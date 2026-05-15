@@ -1,0 +1,116 @@
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.exe
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.deps.json
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.runtimeconfig.json
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\System.Data.SQLite.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.AssemblyReference.cache
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.Properties.Resources.resources
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.GenerateResource.cache
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfoInputs.cache
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfo.cs
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CoreCompileInputs.cache
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CopyComplete
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\refint\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.genruntimeconfig.cache
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\ref\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.BookingHotel.resources
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.CariHotel.resources
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Dashboard.resources
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Kamar.resources
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.FormSignUp.resources
+D:\Semester 3\Program Lanjut\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.FormLogin.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.exe
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.deps.json
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.runtimeconfig.json
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\System.Data.SQLite.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.Properties.Resources.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.BookingHotel.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.CariHotel.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Dashboard.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Kamar.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.FormLogin.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.FormSignUp.resources
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfo.cs
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CopyComplete
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\refint\AplikasiPemesananHotel.dll
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.genruntimeconfig.cache
+C:\Users\HP\Downloads\jeeyang\Kelompok6\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\ref\AplikasiPemesananHotel.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.exe
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.deps.json
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.runtimeconfig.json
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\System.Data.SQLite.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.AssemblyReference.cache
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.Properties.Resources.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.BookingHotel.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.CariHotel.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Dashboard.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Kamar.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.FormLogin.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.FormSignUp.resources
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.GenerateResource.cache
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.GeneratedMSBuildEditorConfig.editorconfig
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfoInputs.cache
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfo.cs
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CoreCompileInputs.cache
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CopyComplete
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\refint\AplikasiPemesananHotel.dll
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.genruntimeconfig.cache
+D:\PERKULIAHAN\SEMESTER 3\Pemograman Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\ref\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.exe
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.deps.json
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.runtimeconfig.json
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\System.Data.SQLite.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\bin\Debug\net7.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.AssemblyReference.cache
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.Properties.Resources.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.BookingHotel.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.CariHotel.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Dashboard.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.Kamar.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.FormLogin.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.View.FormSignUp.resources
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.GenerateResource.cache
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfoInputs.cache
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.AssemblyInfo.cs
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CoreCompileInputs.cache
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.csproj.CopyComplete
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\refint\AplikasiPemesananHotel.dll
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.pdb
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\AplikasiPemesananHotel.genruntimeconfig.cache
+D:\Semester 3\Program Lanjut\FINAL PROJECT PL\AplikasiPemesananHotel-main\AplikasiPemesananHotel\obj\Debug\net7.0-windows\ref\AplikasiPemesananHotel.dll
